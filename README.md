@@ -6,47 +6,62 @@
   <a href="https://Prithvikatkar17.github.io"><img src="https://img.shields.io/badge/Portfolio-0B1220?style=flat-square&logo=googlechrome&logoColor=F59E0B&labelColor=0B1220" alt="Portfolio" /></a>
 </p>
 
-## About
+<p align="center">
+  <img src="./6.gif" height="60" alt="Charizard" />
+  <img src="./25.gif" height="60" alt="Pikachu" />
+  <img src="./94.gif" height="60" alt="Gengar" />
+  <img src="./197.gif" height="60" alt="Umbreon" />
+</p>
+
+<h2>About</h2>
 
 Computer Engineering student at PVGCOET&M, Pune, focused on applied AI/ML, computer vision, and local-first software. I enjoy building complete systems—from data and model design to usable interfaces and offline-first infrastructure.
 
+- **Currently building:** Local-first tools & hybrid retrieval systems
+- **Open to:** AI/ML and Software Engineering internships
+
+<br clear="right" />
+
 ## Featured projects
 
-### [ORBIT](https://github.com/Prithvikatkar17/orbit)
-
-A local-first personal productivity workspace built with strict validation and zero cloud dependency.
-
-`Next.js` · `TypeScript` · `Tailwind CSS` · `Zustand` · `Drizzle ORM` · `SQLite (WAL)`
-
-### [RAG Cache Gateway](https://github.com/Prithvikatkar17/rag-cache-gateway)
-
-A retrieval gateway exploring exact-hash caching and semantic caching for hybrid BM25 and vector retrieval.
-
-`Python` · `FastAPI` · `BM25` · `Vector Retrieval` · `Redis`
-
-### [Attenly](https://github.com/Prithvikatkar17/ai-attendance-system)
-
-A multimodal biometric attendance platform using face and voice verification, with separate teacher and student workflows and QR-based class enrollment.
-
-`Python` · `Streamlit` · `Supabase` · `dlib` · `librosa`
-
-### [Visual Search Engine](https://github.com/Prithvikatkar17/visual-search-engine)
-
-An image retrieval system that learns visual representations and searches for similar images from a local visual index.
-
-`Python` · `Computer Vision` · `Jupyter Notebook` · `Embeddings`
-
-### [AdaIN Style Transfer](https://github.com/Prithvikatkar17/adain-style-transfer)
-
-Neural style transfer implemented from scratch using Adaptive Instance Normalization.
-
-`Python` · `PyTorch` · `Computer Vision` · `Deep Learning`
-
-### [Java DSA Journey](https://github.com/Prithvikatkar17/java-dsa-journey)
-
-A structured collection of data structures and algorithms practice in Java, organized by patterns and problem-solving topics.
-
-`Java` · `Algorithms` · `Data Structures`
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Prithvikatkar17/orbit">ORBIT</a></h3>
+      <p>A local-first personal productivity workspace built with strict validation and zero cloud dependency.</p>
+      <p><code>Next.js</code> · <code>TypeScript</code> · <code>Tailwind CSS</code> · <code>Zustand</code> · <code>Drizzle ORM</code> · <code>SQLite (WAL)</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Prithvikatkar17/rag-cache-gateway">RAG Cache Gateway</a></h3>
+      <p>A retrieval gateway exploring exact-hash caching and semantic caching for hybrid BM25 and vector retrieval.</p>
+      <p><code>Python</code> · <code>FastAPI</code> · <code>BM25</code> · <code>Vector Retrieval</code> · <code>Redis</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Prithvikatkar17/ai-attendance-system">Attenly</a></h3>
+      <p>A multimodal biometric attendance platform using face and voice verification, with separate teacher and student workflows and QR-based class enrollment.</p>
+      <p><code>Python</code> · <code>Streamlit</code> · <code>Supabase</code> · <code>dlib</code> · <code>librosa</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Prithvikatkar17/visual-search-engine">Visual Search Engine</a></h3>
+      <p>An image retrieval system that learns visual representations and searches for similar images from a local visual index.</p>
+      <p><code>Python</code> · <code>Computer Vision</code> · <code>Jupyter Notebook</code> · <code>Embeddings</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Prithvikatkar17/adain-style-transfer">AdaIN Style Transfer</a></h3>
+      <p>Neural style transfer implemented from scratch using Adaptive Instance Normalization.</p>
+      <p><code>Python</code> · <code>PyTorch</code> · <code>Computer Vision</code> · <code>Deep Learning</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Prithvikatkar17/java-dsa-journey">Java DSA Journey</a></h3>
+      <p>A structured collection of data structures and algorithms practice in Java, organized by patterns and problem-solving topics.</p>
+      <p><code>Java</code> · <code>Algorithms</code> · <code>Data Structures</code></p>
+    </td>
+  </tr>
+</table>
 
 ## More learning work
 
@@ -71,6 +86,14 @@ A structured collection of data structures and algorithms practice in Java, orga
 | **Web** | ![Web](https://skillicons.dev/icons?i=nextjs,react,tailwind,fastapi&theme=dark) |
 | **Data** | ![Data](https://skillicons.dev/icons?i=sqlite,postgres,mysql,redis&theme=dark) |
 | **Tools** | ![Tools](https://skillicons.dev/icons?i=docker,aws,linux,git,github,vscode&theme=dark) |
+
+## Activity
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Prithvikatkar17/Prithvikatkar17/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Prithvikatkar17/Prithvikatkar17/output/github-contribution-grid-snake.svg" />
+  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/Prithvikatkar17/Prithvikatkar17/output/github-contribution-grid-snake.svg" />
+</picture>
 
 ## Connect
 
